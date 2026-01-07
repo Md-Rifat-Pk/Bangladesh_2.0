@@ -7,8 +7,16 @@
 
 .ban {
    color: blue;
-   background-color: antiquewhite;
    font-size: larger;
-   font-weight: bolder;
-
+   
+}
+.MMM{
+   
+   margin-left: 400px;
+   margin-right: 400px;
+   
+}
+#lorem{
+   color: chartreuse;
+   background-color: black;
 }
