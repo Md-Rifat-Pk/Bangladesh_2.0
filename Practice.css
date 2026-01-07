@@ -1,0 +1,13 @@
+/* Universal selector*/
+*{
+   padding: 0;
+   margin: 0;
+   
+}
+.ban{
+   color: blue;
+   background-color: antiquewhite;
+   font-size:larger;
+   font-weight: bolder;
+
+}
